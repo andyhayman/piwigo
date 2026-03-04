@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rsp stat="ok">
+<username>andy</username><status>webmaster</status><theme>modus</theme><language>en_GB</language><pwg_token>359c0de0c7136aab89bd6d13187c3a32</pwg_token><charset>utf-8</charset><current_datetime>2025-11-26 20:54:49</current_datetime><version>16.0.0</version><save_visits>0</save_visits><connected_with>api_key</connected_with><available_sizes>
+	<item>square</item>
+	<item>thumb</item>
+	<item>2small</item>
+	<item>xsmall</item>
+	<item>small</item>
+	<item>medium</item>
+	<item>large</item>
+	<item>xlarge</item>
+	<item>xxlarge</item></available_sizes><upload_file_types>jpg,jpeg,png,gif,webp</upload_file_types><upload_form_chunk_size>500</upload_form_chunk_size>
+</rsp>

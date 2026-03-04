@@ -1,0 +1,5 @@
+{
+    "terminal.integrated.suggest.enabled": true,
+    "terminal.integrated.shellIntegration.quickFixEnabled": false,
+    "java.configuration.updateBuildConfiguration": "automatic"
+}

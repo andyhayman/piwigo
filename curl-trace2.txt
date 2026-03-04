@@ -1,0 +1,117 @@
+== Info: Host andyhayman.org:443 was resolved.
+== Info: IPv6: (none)
+== Info: IPv4: 172.67.220.221, 104.21.24.221
+== Info:   Trying 172.67.220.221:443...
+== Info: schannel: disabled automatic use of client certificate
+== Info: ALPN: curl offers http/1.1
+== Info: ALPN: server accepted http/1.1
+== Info: Established connection to andyhayman.org (172.67.220.221 port 443) from 192.168.50.80 port 50085 
+== Info: using HTTP/1.x
+=> Send header, 297 bytes (0x129)
+0000: POST /piwigo/ws.php HTTP/1.1
+001e: Host: andyhayman.org
+0034: User-Agent: curl/8.16.0
+004d: Accept: */*
+005a: Authorization: pkid-20251124-TESVRtLQjT2uSJRI2yp5:D1TEBmLMOvDpc7
+009a: dbvrNjREYxrU29weWo2yBdmtxy
+00b6: Content-Length: 630
+00cb: Content-Type: multipart/form-data; boundary=--------------------
+010b: ----48tK3V63XhI0Mrkfa7C26L
+0127: 
+=> Send data, 630 bytes (0x276)
+0000: --------------------------48tK3V63XhI0Mrkfa7C26L
+0032: Content-Disposition: form-data; name="method"
+0061: 
+0063: pwg.images.upload
+0076: --------------------------48tK3V63XhI0Mrkfa7C26L
+00a8: Content-Disposition: form-data; name="pwg_token"
+00da: 
+00dc: f3d21aa19d67d948205bd5afa5cc0648
+00fe: --------------------------48tK3V63XhI0Mrkfa7C26L
+0130: Content-Disposition: form-data; name="category"
+0161: 
+0163: 1
+0166: --------------------------48tK3V63XhI0Mrkfa7C26L
+0198: Content-Disposition: form-data; name="file"; filename="test-uplo
+01d8: ad.png"
+01e1: Content-Type: image/png
+01fa: 
+01fc: .PNG
+0202: ......IHDR.....................IDATx.c``......+.M.....IEND.B`.
+0242: --------------------------48tK3V63XhI0Mrkfa7C26L--
+== Info: upload completely sent off: 630 bytes
+== Info: schannel: remote party requests renegotiation
+== Info: schannel: renegotiating SSL/TLS connection
+== Info: schannel: SSL/TLS connection renegotiated
+<= Recv header, 17 bytes (0x11)
+0000: HTTP/1.1 200 OK
+<= Recv header, 37 bytes (0x25)
+0000: Date: Wed, 26 Nov 2025 20:54:03 GMT
+<= Recv header, 40 bytes (0x28)
+0000: Content-Type: text/html; charset=UTF-8
+<= Recv header, 28 bytes (0x1c)
+0000: Transfer-Encoding: chunked
+<= Recv header, 24 bytes (0x18)
+0000: Connection: keep-alive
+<= Recv header, 20 bytes (0x14)
+0000: Server: cloudflare
+<= Recv header, 26 bytes (0x1a)
+0000: X-Powered-By: PHP/8.4.14
+<= Recv header, 40 bytes (0x28)
+0000: Expires: Thu, 19 Nov 1981 08:52:00 GMT
+<= Recv header, 52 bytes (0x34)
+0000: Cache-Control: no-store, no-cache, must-revalidate
+<= Recv header, 18 bytes (0x12)
+0000: Pragma: no-cache
+<= Recv header, 29 bytes (0x1d)
+0000: x-frame-options: SAMEORIGIN
+<= Recv header, 33 bytes (0x21)
+0000: x-xss-protection: 1; mode=block
+<= Recv header, 26 bytes (0x1a)
+0000: cf-cache-status: DYNAMIC
+<= Recv header, 226 bytes (0xe2)
+0000: Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url
+0040: ":"https://a.nel.cloudflare.com/report/v4?s=TUkR2EJfKAuOQei4d0w2
+0080: ljlagz%2BYvRaQ0nXByVThobrpzpnKS08umxnin%2FWvzfEUjWyxI1cHcuwp0I5S
+00c0: C9Ux574X8pTlRu91jO2akw%3D%3D"}]}
+<= Recv header, 69 bytes (0x45)
+0000: Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":6048
+0040: 00}
+<= Recv header, 35 bytes (0x23)
+0000: expect-ct: max-age=86400, enforce
+<= Recv header, 30 bytes (0x1e)
+0000: referrer-policy: same-origin
+<= Recv header, 33 bytes (0x21)
+0000: x-content-type-options: nosniff
+<= Recv header, 78 bytes (0x4e)
+0000: Set-Cookie: pwg_id=ebe5bfb80c2eac075bb0b1ad99508b9a; HttpOnly; P
+0040: ath=/piwigo/
+<= Recv header, 30 bytes (0x1e)
+0000: CF-RAY: 9a4c475b5c380ab7-MAN
+<= Recv header, 30 bytes (0x1e)
+0000: alt-svc: h3=":443"; ma=86400
+<= Recv header, 2 bytes (0x2)
+0000: 
+<= Recv data, 1162 bytes (0x48a)
+0000: 47e
+0005: <br />.<b>Deprecated</b>:  stripslashes(): Passing null to param
+0045: eter #1 ($string) of type string is deprecated in <b>/var/www/ht
+0085: ml/piwigo/include/ws_functions/pwg.images.php</b> on line <b>185
+00c5: 1</b><br />.<br />.<b>Fatal error</b>:  Uncaught mysqli_sql_exce
+0105: ption: Column 'file' cannot be null in /var/www/html/piwigo/incl
+0145: ude/dblayer/functions_mysqli.inc.php:132.Stack trace:.#0 /var/ww
+0185: w/html/piwigo/include/dblayer/functions_mysqli.inc.php(132): mys
+01c5: qli-&gt;query().#1 /var/www/html/piwigo/include/dblayer/function
+0205: s_mysqli.inc.php(601): pwg_query().#2 /var/www/html/piwigo/admin
+0245: /include/functions_upload.inc.php(390): single_insert().#3 /var/
+0285: www/html/piwigo/include/ws_functions/pwg.images.php(1872): add_u
+02c5: ploaded_file().#4 /var/www/html/piwigo/include/ws_core.inc.php(6
+0305: 05): ws_images_upload().#5 /var/www/html/piwigo/include/ws_proto
+0345: cols/rest_handler.php(41): PwgServer-&gt;invoke().#6 /var/www/ht
+0385: ml/piwigo/include/ws_core.inc.php(281): PwgRestRequestHandler-&g
+03c5: t;handleRequest().#7 /var/www/html/piwigo/ws.php(22): PwgServer-
+0405: &gt;run().#8 {main}.  thrown in <b>/var/www/html/piwigo/include/
+0445: dblayer/functions_mysqli.inc.php</b> on line <b>132</b><br />.
+0485: 0
+0488: 
+== Info: Connection #0 to host andyhayman.org:443 left intact
